@@ -1,0 +1,20 @@
+{
+  "model": "ppo_speed2",
+  "algorithm": "PPO",
+  "training_reward": "goal/progress/time/turn/collision/timeout shaping",
+  "reward_parameters": {
+    "progress_scale": 0.35,
+    "step_cost": -0.05,
+    "turn_cost": -0.015,
+    "stationary_cost": -0.12,
+    "success_bonus": 3.0,
+    "failure_penalty": -4.0
+  },
+  "action_execution": "direct PPO action; no script, mask, or shield",
+  "requested_additional_steps": 300000,
+  "total_timesteps": 903168,
+  "resume_from": "ppo_speed",
+  "seed": 0,
+  "elapsed_seconds": 354.48811981400286,
+  "evaluation_reward": "raw environment reward"
+}

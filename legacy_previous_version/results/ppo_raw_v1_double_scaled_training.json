@@ -1,0 +1,8 @@
+{
+  "model": "ppo_raw",
+  "shaped_training_reward": false,
+  "steps": 250000,
+  "seed": 0,
+  "elapsed_seconds": 268.8285263300004,
+  "evaluation_reward": "raw environment reward"
+}

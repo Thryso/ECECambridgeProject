@@ -1,0 +1,4 @@
+*.docx
+*.zip
+__pycache__
+figures

@@ -1,0 +1,18 @@
+{
+  "policy": "PPO stress (direct actions)",
+  "episodes": 1000,
+  "seed_start": 30000,
+  "successes": 1000,
+  "collisions": 0,
+  "freezes": 0,
+  "success_rate": 1.0,
+  "collision_rate": 0.0,
+  "freeze_rate": 0.0,
+  "mean_steps": 13.916,
+  "mean_success_steps": 13.916,
+  "mean_raw_return": 0.913025,
+  "action_overrides": 0,
+  "total_actions": 13916,
+  "latency_mean_ms": 3.039673172607071,
+  "latency_p95_ms": 4.2530835
+}

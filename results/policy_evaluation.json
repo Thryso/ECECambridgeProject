@@ -1,0 +1,38 @@
+[
+  {
+    "policy": "Random",
+    "episodes": 200,
+    "seed_start": 10000,
+    "successes": 0,
+    "collisions": 200,
+    "freezes": 0,
+    "success_rate": 0.0,
+    "collision_rate": 1.0,
+    "freeze_rate": 0.0,
+    "mean_steps": 7.065,
+    "mean_success_steps": null,
+    "mean_raw_return": -1.0,
+    "action_overrides": 0,
+    "total_actions": 1413,
+    "latency_mean_ms": 0.004060449398443029,
+    "latency_p95_ms": 0.011048799999999996
+  },
+  {
+    "policy": "PPO (direct actions)",
+    "episodes": 200,
+    "seed_start": 10000,
+    "successes": 200,
+    "collisions": 0,
+    "freezes": 0,
+    "success_rate": 1.0,
+    "collision_rate": 0.0,
+    "freeze_rate": 0.0,
+    "mean_steps": 14.85,
+    "mean_success_steps": 14.85,
+    "mean_raw_return": 0.9071875,
+    "action_overrides": 0,
+    "total_actions": 2970,
+    "latency_mean_ms": 0.32923363164983166,
+    "latency_p95_ms": 0.40095105000000003
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "model": "ppo_pure",
+  "algorithm": "PPO",
+  "training_reward": "goal/progress/time/collision/timeout shaping",
+  "action_execution": "direct PPO action; no script, mask, or shield",
+  "steps": 400000,
+  "seed": 0,
+  "elapsed_seconds": 351.55551872100114,
+  "evaluation_reward": "raw environment reward"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "scenario": "Collision-free operation",
+    "criterion": "0 collisions in 200 held-out episodes",
+    "passed": true
+  },
+  {
+    "scenario": "No aisle blocking",
+    "criterion": "freeze rate <= 1% over 200 held-out episodes",
+    "passed": true
+  },
+  {
+    "scenario": "Route completion",
+    "criterion": "success rate >= 95% over 200 held-out episodes",
+    "passed": true
+  },
+  {
+    "scenario": "Control-loop budget",
+    "criterion": "p95 decision latency < 20 ms",
+    "passed": true
+  },
+  {
+    "scenario": "Pure-PPO action path",
+    "criterion": "0 action overrides during held-out evaluation",
+    "passed": true
+  }
+]

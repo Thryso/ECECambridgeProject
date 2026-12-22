@@ -1,0 +1,187 @@
+{"kind":"deck","id":"pr/cl6zzi","name":"Deck"}
+{"kind":"layout","layoutId":"4a96ebda-3b6c-42da-8c5d-e0c512e89b46","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"b84bc4ca-0cb3-42d5-a577-6728a45ec828","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/t78dhs","slide":1,"title":"ROBOT NAVIGATION","textShapes":6}
+{"kind":"textbox","id":"sh/qhcv6tsz","slide":1,"name":"Cover eyebrow","text":"ROBOT NAVIGATION","textPreview":"ROBOT NAVIGATION","textChars":16,"textLines":1,"bbox":[64,52,420,28]}
+{"kind":"textbox","id":"sh/d43uh8ra","slide":1,"name":"Deck title","text":"Robot Obstacle\nAvoidance and\nPath Planning","textPreview":"Robot Obstacle | Avoidance and | Path Planning","textChars":42,"textLines":3,"bbox":[64,105,560,265]}
+{"kind":"textbox","id":"sh/sjud83ap","slide":1,"name":"Cover subtitle","text":"Pure PPO control with classical planning baselines","textPreview":"Pure PPO control with classical planning baselines","textChars":50,"textLines":1,"bbox":[68,390,500,50]}
+{"kind":"shape","id":"sh/3e1cbe98","slide":1,"name":"MiniGrid Dynamic Obstacles 6×6 pill","bbox":[68,468,328,34]}
+{"kind":"textbox","id":"sh/idsb29sn","slide":1,"name":"MiniGrid Dynamic Obstacles 6×6 pill text","text":"MiniGrid Dynamic Obstacles 6×6","textPreview":"MiniGrid Dynamic Obstacles 6×6","textChars":30,"textLines":1,"bbox":[78,470,308,30]}
+{"kind":"shape","id":"sh/5gjudore","slide":1,"name":"Cover image frame","bbox":[642,70,574,536]}
+{"kind":"textbox","id":"sh/va1c7e9c","slide":1,"name":"Cover claim","text":"Direct actions · no scripted controller · no safety override","textPreview":"Direct actions · no scripted controller · no safety override","textChars":60,"textLines":1,"bbox":[66,623,650,34]}
+{"kind":"textbox","id":"sh/u98by9sr","slide":1,"name":"Cover footer","text":"ECE Cambridge Project","textPreview":"ECE Cambridge Project","textChars":21,"textLines":1,"bbox":[986,650,230,22]}
+{"kind":"image","id":"im/d03ql87q","slide":1,"name":"","alt":"Comparison of A-star, dynamic-window, and potential-field planner paths","bbox":[668,101,522,470]}
+{"kind":"notes","id":"nt/t78dhs","slide":1,"text":"[Sources]\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\Robot_Navigation_Project_Report.docx\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\figures\\planner_comparison.png\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\ppo_pure_training.json\n[/Sources]"}
+{"kind":"slide","id":"sl/x3no6i","slide":2,"title":"PROBLEM & DATA","textShapes":16}
+{"kind":"textbox","id":"sh/b2h0jytw","slide":2,"name":"Section 2","text":"PROBLEM & DATA","textPreview":"PROBLEM & DATA","textChars":14,"textLines":1,"bbox":[64,30,420,25]}
+{"kind":"textbox","id":"sh/cnqhc3uh","slide":2,"name":"Slide 2 title","text":"A small grid still poses a hard control problem","textPreview":"A small grid still poses a hard control problem","textChars":47,"textLines":1,"bbox":[64,62,1120,70]}
+{"kind":"shape","id":"sh/xojil8b2","slide":2,"name":"Title rule","bbox":[64,137,1152,2]}
+{"kind":"shape","id":"sh/2x8z6tcz","slide":2,"name":"dynamic grid world metric panel","bbox":[64,176,330,126]}
+{"kind":"shape","id":"sh/3yhgfytk","slide":2,"name":"dynamic grid world accent","bbox":[64,176,8,126]}
+{"kind":"textbox","id":"sh/ozqh8ju5","slide":2,"name":"dynamic grid world value","text":"6 × 6","textPreview":"6 × 6","textChars":5,"textLines":1,"bbox":[90,191,288,58]}
+{"kind":"textbox","id":"sh/p0zihobq","slide":2,"name":"dynamic grid world label","text":"dynamic grid world","textPreview":"dynamic grid world","textChars":18,"textLines":1,"bbox":[92,254,286,28]}
+{"kind":"shape","id":"sh/etoz29c3","slide":2,"name":"symbolic local observation metric panel","bbox":[415,176,330,126]}
+{"kind":"shape","id":"sh/fuxgbeto","slide":2,"name":"symbolic local observation accent","bbox":[415,176,8,126]}
+{"kind":"textbox","id":"sh/ne903q5o","slide":2,"name":"symbolic local observation value","text":"7 × 7 × 3","textPreview":"7 × 7 × 3","textChars":9,"textLines":1,"bbox":[441,191,288,58]}
+{"kind":"textbox","id":"sh/md0zalo3","slide":2,"name":"symbolic local observation label","text":"symbolic local observation","textPreview":"symbolic local observation","textChars":26,"textLines":1,"bbox":[443,254,286,28]}
+{"kind":"shape","id":"sh/9gri50ne","slide":2,"name":"direct actions metric panel","bbox":[766,176,330,126]}
+{"kind":"shape","id":"sh/ofihcv6t","slide":2,"name":"direct actions accent","bbox":[766,176,8,126]}
+{"kind":"textbox","id":"sh/bi907q5k","slide":2,"name":"direct actions value","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[792,191,288,58]}
+{"kind":"textbox","id":"sh/ah0ze5oz","slide":2,"name":"direct actions label","text":"direct actions","textPreview":"direct actions","textChars":14,"textLines":1,"bbox":[794,254,286,28]}
+{"kind":"textbox","id":"sh/x4bi90nq","slide":2,"name":"Action labels","text":"left · right · forward","textPreview":"left · right · forward","textChars":22,"textLines":1,"bbox":[860,275,210,24]}
+{"kind":"shape","id":"sh/wj2hgv65","slide":2,"name":"Online data panel","bbox":[64,336,1032,248]}
+{"kind":"textbox","id":"sh/rmpgv65g","slide":2,"name":"Data question","text":"Where does the experiment data come from?","textPreview":"Where does the experiment data come from?","textChars":41,"textLines":1,"bbox":[96,364,720,44]}
+{"kind":"textbox","id":"sh/qlgz21ov","slide":2,"name":"Online data explanation","text":"The agent generates its own training data by interacting with MiniGrid. Each environment step produces an observation, selected action, reward, termination signal, and next observation. Eight environments run in parallel; there is no offline demonstration dataset.","textPreview":"The agent generates its own training data by interacting with MiniGrid. Each environment step produces an observation, selected action, r...","textChars":264,"textLines":1,"bbox":[96,420,925,110]}
+{"kind":"shape","id":"sh/edobqdcf","slide":2,"name":"ONLINE INTERACTION pill","bbox":[96,536,205,34]}
+{"kind":"textbox","id":"sh/fexczyt0","slide":2,"name":"ONLINE INTERACTION pill text","text":"ONLINE INTERACTION","textPreview":"ONLINE INTERACTION","textChars":18,"textLines":1,"bbox":[106,538,185,30]}
+{"kind":"shape","id":"sh/gfqts3ul","slide":2,"name":"NO SCRIPTED LABELS pill","bbox":[316,536,205,34]}
+{"kind":"textbox","id":"sh/1gzu18b6","slide":2,"name":"NO SCRIPTED LABELS pill text","text":"NO SCRIPTED LABELS","textPreview":"NO SCRIPTED LABELS","textChars":18,"textLines":1,"bbox":[326,538,185,30]}
+{"kind":"shape","id":"sh/69obmtcj","slide":2,"name":"MOVING OBSTACLES pill","bbox":[536,536,205,34]}
+{"kind":"textbox","id":"sh/raxsvyt4","slide":2,"name":"MOVING OBSTACLES pill text","text":"MOVING OBSTACLES","textPreview":"MOVING OBSTACLES","textChars":16,"textLines":1,"bbox":[546,538,185,30]}
+{"kind":"textbox","id":"sh/sb6to3up","slide":2,"name":"Footer label","text":"Robot Navigation · Pure PPO","textPreview":"Robot Navigation · Pure PPO","textChars":27,"textLines":1,"bbox":[64,683,500,18]}
+{"kind":"textbox","id":"sh/tcfux8ba","slide":2,"name":"Slide number","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1154,680,62,22]}
+{"kind":"notes","id":"nt/x3no6i","slide":2,"text":"[Sources]\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\robotnavigation.py\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\ppo_pure_training.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\Robot_Navigation_Project_Report.docx\n[/Sources]"}
+{"kind":"slide","id":"sl/uefw8y","slide":3,"title":"POLICY ARCHITECTURE","textShapes":19}
+{"kind":"textbox","id":"sh/on2lcvel","slide":3,"name":"Section 3","text":"POLICY ARCHITECTURE","textPreview":"POLICY ARCHITECTURE","textChars":19,"textLines":1,"bbox":[64,30,420,25]}
+{"kind":"textbox","id":"sh/nmt4jqx0","slide":3,"name":"Slide 3 title","text":"Every executed action comes directly from PPO","textPreview":"Every executed action comes directly from PPO","textChars":45,"textLines":1,"bbox":[64,62,1120,70]}
+{"kind":"shape","id":"sh/2lk3alwf","slide":3,"name":"Title rule","bbox":[64,137,1152,2]}
+{"kind":"shape","id":"sh/1kbmhgfu","slide":3,"name":"Connector 1","bbox":[296,302,54,5]}
+{"kind":"shape","id":"sh/0j2l8bep","slide":3,"name":"Arrow 1","bbox":[334,289,24,31]}
+{"kind":"shape","id":"sh/fi94f6x4","slide":3,"name":"Connector 2","bbox":[582,302,54,5]}
+{"kind":"shape","id":"sh/eh0361wj","slide":3,"name":"Arrow 2","bbox":[620,289,24,31]}
+{"kind":"shape","id":"sh/dwrmdgfy","slide":3,"name":"Connector 3","bbox":[868,302,54,5]}
+{"kind":"shape","id":"sh/svil4bed","slide":3,"name":"Arrow 3","bbox":[906,289,24,31]}
+{"kind":"shape","id":"sh/m9w3ehk7","slide":3,"name":"OBSERVE stage","bbox":[64,215,240,196]}
+{"kind":"shape","id":"sh/na5k7mls","slide":3,"name":"OBSERVE number circle","bbox":[84,234,48,48]}
+{"kind":"textbox","id":"sh/obelgr2d","slide":3,"name":"OBSERVE number","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[84,237,48,42]}
+{"kind":"textbox","id":"sh/9cn29c3y","slide":3,"name":"OBSERVE heading","text":"OBSERVE","textPreview":"OBSERVE","textChars":7,"textLines":1,"bbox":[146,238,135,36]}
+{"kind":"textbox","id":"sh/e5cjaxkb","slide":3,"name":"OBSERVE detail","text":"7×7×3 symbolic grid","textPreview":"7×7×3 symbolic grid","textChars":19,"textLines":1,"bbox":[86,302,196,77]}
+{"kind":"shape","id":"sh/z6lk32lw","slide":3,"name":"ENCODE stage","bbox":[350,215,240,196]}
+{"kind":"shape","id":"sh/07u1c721","slide":3,"name":"ENCODE number circle","bbox":[370,234,48,48]}
+{"kind":"textbox","id":"sh/18325c3m","slide":3,"name":"ENCODE number","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[370,237,48,42]}
+{"kind":"textbox","id":"sh/qhsj6xkz","slide":3,"name":"ENCODE heading","text":"ENCODE","textPreview":"ENCODE","textChars":6,"textLines":1,"bbox":[432,238,135,36]}
+{"kind":"textbox","id":"sh/rilkz2lk","slide":3,"name":"ENCODE detail","text":"Conv 16→32\n96 features","textPreview":"Conv 16→32 | 96 features","textChars":22,"textLines":2,"bbox":[372,302,196,77]}
+{"kind":"shape","id":"sh/fmh07y1c","slide":3,"name":"PREDICT stage","bbox":[636,215,240,196]}
+{"kind":"shape","id":"sh/ul8zet0r","slide":3,"name":"PREDICT number circle","bbox":[656,234,48,48]}
+{"kind":"textbox","id":"sh/hozi98ji","slide":3,"name":"PREDICT number","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[656,237,48,42]}
+{"kind":"textbox","id":"sh/gnqhg3ix","slide":3,"name":"PREDICT heading","text":"PREDICT","textPreview":"PREDICT","textChars":7,"textLines":1,"bbox":[718,238,135,36]}
+{"kind":"textbox","id":"sh/3q10by1o","slide":3,"name":"PREDICT detail","text":"Actor probabilities\n+ critic V(s)","textPreview":"Actor probabilities | + critic V(s)","textChars":33,"textLines":2,"bbox":[658,302,196,77]}
+{"kind":"shape","id":"sh/2p8zit03","slide":3,"name":"ACT stage","bbox":[922,215,240,196]}
+{"kind":"shape","id":"sh/pcjid8je","slide":3,"name":"ACT number circle","bbox":[942,234,48,48]}
+{"kind":"textbox","id":"sh/4rahk3it","slide":3,"name":"ACT number","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[942,237,48,42]}
+{"kind":"textbox","id":"sh/juxgze14","slide":3,"name":"ACT heading","text":"ACT","textPreview":"ACT","textChars":3,"textLines":1,"bbox":[1004,238,135,36]}
+{"kind":"textbox","id":"sh/itoz690j","slide":3,"name":"ACT detail","text":"env.step(action)","textPreview":"env.step(action)","textChars":16,"textLines":1,"bbox":[944,302,196,77]}
+{"kind":"shape","id":"sh/on25kbu5","slide":3,"name":"Direct action proof panel","bbox":[64,459,1144,155]}
+{"kind":"textbox","id":"sh/9ob6tgvq","slide":3,"name":"Override count","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[95,476,130,70]}
+{"kind":"textbox","id":"sh/ml0ni1cf","slide":3,"name":"Override label","text":"proposed-vs-executed action differences","textPreview":"proposed-vs-executed action differences","textChars":39,"textLines":1,"bbox":[245,484,430,40]}
+{"kind":"textbox","id":"sh/nmtor6dk","slide":3,"name":"Direct action proof","text":"Measured across 2,970 actions in the 200-seed formal evaluation. No scripted controller, action mask, or safety shield changes the action.","textPreview":"Measured across 2,970 actions in the 200-seed formal evaluation. No scripted controller, action mask, or safety shield changes the action.","textChars":138,"textLines":1,"bbox":[245,530,840,55]}
+{"kind":"textbox","id":"sh/0ji5gbu9","slide":3,"name":"Footer label","text":"Robot Navigation · Pure PPO","textPreview":"Robot Navigation · Pure PPO","textChars":27,"textLines":1,"bbox":[64,683,500,18]}
+{"kind":"textbox","id":"sh/1krmpgvu","slide":3,"name":"Slide number","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1154,680,62,22]}
+{"kind":"notes","id":"nt/uefw8y","slide":3,"text":"[Sources]\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\robotnavigation.py\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\policy_evaluation.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\ppo_pure_training.json\n[/Sources]"}
+{"kind":"slide","id":"sl/8afrrv","slide":4,"title":"PPO TRAINING MECHANICS","textShapes":23}
+{"kind":"textbox","id":"sh/n21cvy10","slide":4,"name":"Section 4","text":"PPO TRAINING MECHANICS","textPreview":"PPO TRAINING MECHANICS","textChars":22,"textLines":1,"bbox":[64,30,420,25]}
+{"kind":"textbox","id":"sh/o3ato3il","slide":4,"name":"Slide 4 title","text":"One rollout becomes 80 PPO updates","textPreview":"One rollout becomes 80 PPO updates","textChars":34,"textLines":1,"bbox":[64,62,1120,70]}
+{"kind":"shape","id":"sh/p4jux8j6","slide":4,"name":"Title rule","bbox":[64,137,1152,2]}
+{"kind":"shape","id":"sh/ex8bit0j","slide":4,"name":"Collect-learn connector","bbox":[365,306,68,5]}
+{"kind":"shape","id":"sh/fyhcre14","slide":4,"name":"Collect-learn arrow","bbox":[415,292,26,34]}
+{"kind":"shape","id":"sh/0zqtkjip","slide":4,"name":"Learn-repeat connector","bbox":[787,306,68,5]}
+{"kind":"shape","id":"sh/10jutoja","slide":4,"name":"Learn-repeat arrow","bbox":[837,292,26,34]}
+{"kind":"shape","id":"sh/q98be90n","slide":4,"name":"COLLECT card","bbox":[64,184,330,294]}
+{"kind":"textbox","id":"sh/rahsne1s","slide":4,"name":"COLLECT number","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[86,205,50,30]}
+{"kind":"textbox","id":"sh/bu5cbe5c","slide":4,"name":"COLLECT title","text":"COLLECT","textPreview":"COLLECT","textChars":7,"textLines":1,"bbox":[138,202,210,38]}
+{"kind":"textbox","id":"sh/qtwbi94r","slide":4,"name":"COLLECT value","text":"8 × 256","textPreview":"8 × 256","textChars":7,"textLines":1,"bbox":[88,250,282,67]}
+{"kind":"textbox","id":"sh/dgnud4ni","slide":4,"name":"COLLECT subtitle","text":"2,048 transitions","textPreview":"2,048 transitions","textChars":17,"textLines":1,"bbox":[88,319,282,34]}
+{"kind":"textbox","id":"sh/cfetkzmx","slide":4,"name":"COLLECT body","text":"Eight environments share one PPO policy and each contributes 256 time steps.","textPreview":"Eight environments share one PPO policy and each contributes 256 time steps.","textChars":76,"textLines":1,"bbox":[90,365,278,78]}
+{"kind":"shape","id":"sh/zipcfe5o","slide":4,"name":"LEARN card","bbox":[440,184,330,294]}
+{"kind":"textbox","id":"sh/yhwbm943","slide":4,"name":"LEARN number","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[462,205,50,30]}
+{"kind":"textbox","id":"sh/lk7uhone","slide":4,"name":"LEARN title","text":"LEARN","textPreview":"LEARN","textChars":5,"textLines":1,"bbox":[514,202,210,38]}
+{"kind":"textbox","id":"sh/0jytojm9","slide":4,"name":"LEARN value","text":"8 × 10","textPreview":"8 × 10","textChars":6,"textLines":1,"bbox":[464,250,282,67]}
+{"kind":"textbox","id":"sh/fmls3u54","slide":4,"name":"LEARN subtitle","text":"80 optimizer updates","textPreview":"80 optimizer updates","textChars":20,"textLines":1,"bbox":[464,319,282,34]}
+{"kind":"textbox","id":"sh/ulcbap4j","slide":4,"name":"LEARN body","text":"The rollout is split into eight mini-batches and reused for ten epochs.","textPreview":"The rollout is split into eight mini-batches and reused for ten epochs.","textChars":71,"textLines":1,"bbox":[466,365,278,78]}
+{"kind":"shape","id":"sh/ihkfixo7","slide":4,"name":"REPEAT card","bbox":[862,184,330,294]}
+{"kind":"textbox","id":"sh/jitwb2ps","slide":4,"name":"REPEAT number","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[884,205,50,30]}
+{"kind":"textbox","id":"sh/kj2xkn6d","slide":4,"name":"REPEAT title","text":"REPEAT","textPreview":"REPEAT","textChars":6,"textLines":1,"bbox":[936,202,210,38]}
+{"kind":"textbox","id":"sh/54beds7y","slide":4,"name":"REPEAT value","text":"≈ 196","textPreview":"≈ 196","textChars":5,"textLines":1,"bbox":[886,250,282,67]}
+{"kind":"textbox","id":"sh/ad0fedob","slide":4,"name":"REPEAT subtitle","text":"rollouts requested","textPreview":"rollouts requested","textChars":18,"textLines":1,"bbox":[886,319,282,34]}
+{"kind":"textbox","id":"sh/ve9w7ipw","slide":4,"name":"REPEAT body","text":"Discard the old buffer, continue with the updated shared policy, and collect again.","textPreview":"Discard the old buffer, continue with the updated shared policy, and collect again.","textChars":83,"textLines":1,"bbox":[888,365,278,78]}
+{"kind":"shape","id":"sh/wfixgn6h","slide":4,"name":"Training total panel","bbox":[64,514,1128,117]}
+{"kind":"textbox","id":"sh/xgre9s7m","slide":4,"name":"Requested steps","text":"400,000 requested","textPreview":"400,000 requested","textChars":17,"textLines":1,"bbox":[94,530,265,38]}
+{"kind":"textbox","id":"sh/m9gvadoz","slide":4,"name":"Requested arrow","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[367,526,44,44]}
+{"kind":"textbox","id":"sh/na9w3ypk","slide":4,"name":"Actual steps","text":"401,408 actual transitions","textPreview":"401,408 actual transitions","textChars":26,"textLines":1,"bbox":[424,530,330,38]}
+{"kind":"textbox","id":"sh/p4fi9gr2","slide":4,"name":"Reward distinction","text":"Training uses shaped reward; formal evaluation uses raw MiniGrid reward.","textPreview":"Training uses shaped reward; formal evaluation uses raw MiniGrid reward.","textChars":72,"textLines":1,"bbox":[94,576,950,30]}
+{"kind":"textbox","id":"sh/436hgbqh","slide":4,"name":"Footer label","text":"Robot Navigation · Pure PPO","textPreview":"Robot Navigation · Pure PPO","textChars":27,"textLines":1,"bbox":[64,683,500,18]}
+{"kind":"textbox","id":"sh/32x0769c","slide":4,"name":"Slide number","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1154,680,62,22]}
+{"kind":"notes","id":"nt/8afrrv","slide":4,"text":"[Sources]\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\ppo_pure_training.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\robotnavigation.py\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\Robot_Navigation_Project_Report.docx\n[/Sources]"}
+{"kind":"slide","id":"sl/6jyvze","slide":5,"title":"TRAINING ANALYSIS","textShapes":12}
+{"kind":"textbox","id":"sh/0jyt0j2d","slide":5,"name":"Section 5","text":"TRAINING ANALYSIS","textPreview":"TRAINING ANALYSIS","textChars":17,"textLines":1,"bbox":[64,30,420,25]}
+{"kind":"textbox","id":"sh/zipcre1s","slide":5,"name":"Slide 5 title","text":"PPO succeeds—but plateaus near 15 actions","textPreview":"PPO succeeds—but plateaus near 15 actions","textChars":41,"textLines":1,"bbox":[64,62,1120,70]}
+{"kind":"shape","id":"sh/yhwby9k7","slide":5,"name":"Title rule","bbox":[64,137,1152,2]}
+{"kind":"shape","id":"sh/9o7uxoju","slide":5,"name":"Training chart frame","bbox":[64,166,760,455]}
+{"kind":"textbox","id":"sh/nmpcve14","slide":5,"name":"Interpretation heading","text":"WHAT THE CURVES SAY","textPreview":"WHAT THE CURVES SAY","textChars":19,"textLines":1,"bbox":[862,176,328,31]}
+{"kind":"shape","id":"sh/mlgbm9kj","slide":5,"name":"RETURN bullet","bbox":[862,228,16,16]}
+{"kind":"textbox","id":"sh/psnalkjq","slide":5,"name":"RETURN heading","text":"RETURN","textPreview":"RETURN","textChars":6,"textLines":1,"bbox":[892,225,260,25]}
+{"kind":"textbox","id":"sh/oretsz25","slide":5,"name":"RETURN explanation","text":"Shaped episodic return rises from roughly −8 to +4.57.","textPreview":"Shaped episodic return rises from roughly −8 to +4.57.","textChars":54,"textLines":1,"bbox":[892,255,300,72]}
+{"kind":"shape","id":"sh/yho7yx43","slide":5,"name":"EFFICIENCY bullet","bbox":[862,346,16,16]}
+{"kind":"textbox","id":"sh/zixor2lo","slide":5,"name":"EFFICIENCY heading","text":"EFFICIENCY","textPreview":"EFFICIENCY","textChars":10,"textLines":1,"bbox":[892,343,260,25]}
+{"kind":"textbox","id":"sh/0j6p07m9","slide":5,"name":"EFFICIENCY explanation","text":"Episode length settles around 13–15 actions; the 10-step goal is not reached.","textPreview":"Episode length settles around 13–15 actions; the 10-step goal is not reached.","textChars":77,"textLines":1,"bbox":[892,373,300,72]}
+{"kind":"shape","id":"sh/lkf6tc3u","slide":5,"name":"LOSSES bullet","bbox":[862,464,16,16]}
+{"kind":"textbox","id":"sh/mlo72h4z","slide":5,"name":"LOSSES heading","text":"LOSSES","textPreview":"LOSSES","textChars":6,"textLines":1,"bbox":[892,461,260,25]}
+{"kind":"textbox","id":"sh/nmhovmlk","slide":5,"name":"LOSSES explanation","text":"Policy and value losses diagnose optimization, but held-out outcomes determine quality.","textPreview":"Policy and value losses diagnose optimization, but held-out outcomes determine quality.","textChars":87,"textLines":1,"bbox":[892,491,300,72]}
+{"kind":"shape","id":"sh/8nqp4rm5","slide":5,"name":"Chart status callout","bbox":[846,570,362,60]}
+{"kind":"textbox","id":"sh/9oz6xc3q","slide":5,"name":"Chart status text","text":"Efficiency trial 3 · pure PPO · not promoted","textPreview":"Efficiency trial 3 · pure PPO · not promoted","textChars":44,"textLines":1,"bbox":[864,581,326,36]}
+{"kind":"textbox","id":"sh/up876h4b","slide":5,"name":"Footer label","text":"Robot Navigation · Pure PPO","textPreview":"Robot Navigation · Pure PPO","textChars":27,"textLines":1,"bbox":[64,683,500,18]}
+{"kind":"textbox","id":"sh/vahozmlw","slide":5,"name":"Slide number","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1154,680,62,22]}
+{"kind":"image","id":"im/lw369gfq","slide":5,"name":"","alt":"Four-panel PPO training plot showing return, episode length, policy loss, and value loss","bbox":[79,181,730,425]}
+{"kind":"notes","id":"nt/6jyvze","slide":5,"text":"[Sources]\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\figures\\training_dynamics.png\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\ppo_pure_training.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\Robot_Navigation_Project_Report.docx\n[/Sources]"}
+{"kind":"slide","id":"sl/gzwrmx","slide":6,"title":"FORMAL EVALUATION","textShapes":12}
+{"kind":"textbox","id":"sh/psbap4be","slide":6,"name":"Section 6","text":"FORMAL EVALUATION","textPreview":"FORMAL EVALUATION","textChars":17,"textLines":1,"bbox":[64,30,420,25]}
+{"kind":"textbox","id":"sh/2pkrupsn","slide":6,"name":"Slide 6 title","text":"Pure PPO succeeded on all 200 held-out seeds","textPreview":"Pure PPO succeeded on all 200 held-out seeds","textChars":44,"textLines":1,"bbox":[64,62,1120,70]}
+{"kind":"shape","id":"sh/3qtsnut8","slide":6,"name":"Title rule","bbox":[64,137,1152,2]}
+{"kind":"shape","id":"sh/gn29szah","slide":6,"name":"Outcome image frame","bbox":[64,170,610,422]}
+{"kind":"shape","id":"sh/e10rqpcr","slide":6,"name":"success metric panel","bbox":[712,171,235,126]}
+{"kind":"shape","id":"sh/fmtsjutc","slide":6,"name":"success accent","bbox":[712,171,8,126]}
+{"kind":"textbox","id":"sh/0jm94ja1","slide":6,"name":"success value","text":"100%","textPreview":"100%","textChars":4,"textLines":1,"bbox":[738,186,193,58]}
+{"kind":"textbox","id":"sh/lkvaxobm","slide":6,"name":"success label","text":"success","textPreview":"success","textChars":7,"textLines":1,"bbox":[740,249,191,28]}
+{"kind":"shape","id":"sh/dszeds7u","slide":6,"name":"collisions / freezes metric panel","bbox":[968,171,235,126]}
+{"kind":"shape","id":"sh/cr6x4nq9","slide":6,"name":"collisions / freezes accent","bbox":[968,171,8,126]}
+{"kind":"textbox","id":"sh/bqxwbipo","slide":6,"name":"collisions / freezes value","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[994,186,193,58]}
+{"kind":"textbox","id":"sh/qpof2d83","slide":6,"name":"collisions / freezes label","text":"collisions / freezes","textPreview":"collisions / freezes","textChars":20,"textLines":1,"bbox":[996,249,191,28]}
+{"kind":"shape","id":"sh/pofe987i","slide":6,"name":"mean actions to termination metric panel","bbox":[712,321,491,126]}
+{"kind":"shape","id":"sh/on6x0nqx","slide":6,"name":"mean actions to termination accent","bbox":[712,321,8,126]}
+{"kind":"textbox","id":"sh/3mxw7ips","slide":6,"name":"mean actions to termination value","text":"14.85","textPreview":"14.85","textChars":5,"textLines":1,"bbox":[738,336,449,58]}
+{"kind":"textbox","id":"sh/2lofyd87","slide":6,"name":"mean actions to termination label","text":"mean actions to termination","textPreview":"mean actions to termination","textChars":27,"textLines":1,"bbox":[740,399,447,28]}
+{"kind":"shape","id":"sh/9kjylc72","slide":6,"name":"Evaluation method panel","bbox":[712,481,491,111]}
+{"kind":"textbox","id":"sh/8jqxc7qh","slide":6,"name":"Evaluation method heading","text":"RAW REWARD · SEEDS 10,000–10,199","textPreview":"RAW REWARD · SEEDS 10,000–10,199","textChars":32,"textLines":1,"bbox":[737,496,440,27]}
+{"kind":"textbox","id":"sh/snyh8bed","slide":6,"name":"Evaluation method detail","text":"0 action overrides across 2,970 executed actions","textPreview":"0 action overrides across 2,970 executed actions","textChars":48,"textLines":1,"bbox":[737,534,440,34]}
+{"kind":"textbox","id":"sh/torihgfy","slide":6,"name":"Footer label","text":"Robot Navigation · Pure PPO","textPreview":"Robot Navigation · Pure PPO","textChars":27,"textLines":1,"bbox":[64,683,500,18]}
+{"kind":"textbox","id":"sh/61gz6lwn","slide":6,"name":"Slide number","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1154,680,62,22]}
+{"kind":"image","id":"im/4fq5k3m9","slide":6,"name":"","alt":"Random-policy collision beside pure-PPO successful navigation","bbox":[79,185,580,392]}
+{"kind":"notes","id":"nt/gzwrmx","slide":6,"text":"[Sources]\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\policy_evaluation.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\figures\\policy_outcomes.png\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\models\\ppo_pure.zip\n[/Sources]"}
+{"kind":"slide","id":"sl/jxpo4e","slide":7,"title":"CONCLUSION","textShapes":17}
+{"kind":"textbox","id":"sh/uponu143","slide":7,"name":"Section 7","text":"CONCLUSION","textPreview":"CONCLUSION","textChars":10,"textLines":1,"bbox":[64,30,420,25]}
+{"kind":"textbox","id":"sh/hsz6pg3u","slide":7,"name":"Slide 7 title","text":"Safe in simulation; the 10-step objective remains open","textPreview":"Safe in simulation; the 10-step objective remains open","textChars":54,"textLines":1,"bbox":[64,62,1120,70]}
+{"kind":"shape","id":"sh/wr65wbm9","slide":7,"name":"Title rule","bbox":[64,137,1152,2]}
+{"kind":"shape","id":"sh/juhorqlk","slide":7,"name":"formal successes metric panel","bbox":[64,176,346,126]}
+{"kind":"shape","id":"sh/it8nyl4f","slide":7,"name":"formal successes accent","bbox":[64,176,8,126]}
+{"kind":"textbox","id":"sh/5wz6tg3q","slide":7,"name":"formal successes value","text":"200 / 200","textPreview":"200 / 200","textChars":9,"textLines":1,"bbox":[90,191,304,58]}
+{"kind":"textbox","id":"sh/4vq50vm5","slide":7,"name":"formal successes label","text":"formal successes","textPreview":"formal successes","textChars":16,"textLines":1,"bbox":[92,254,302,28]}
+{"kind":"shape","id":"sh/zyd4fmlg","slide":7,"name":"stress-test successes metric panel","bbox":[431,176,346,126]}
+{"kind":"shape","id":"sh/yx4nmh4v","slide":7,"name":"stress-test successes accent","bbox":[431,176,8,126]}
+{"kind":"textbox","id":"sh/wv21wvqh","slide":7,"name":"stress-test successes value","text":"1,000 / 1,000","textPreview":"1,000 / 1,000","textChars":13,"textLines":1,"bbox":[457,191,304,58]}
+{"kind":"textbox","id":"sh/xwb25gr2","slide":7,"name":"stress-test successes label","text":"stress-test successes","textPreview":"stress-test successes","textChars":21,"textLines":1,"bbox":[459,254,302,28]}
+{"kind":"shape","id":"sh/a9kjulsr","slide":7,"name":"action overrides metric panel","bbox":[798,176,346,126]}
+{"kind":"shape","id":"sh/vatk3q9w","slide":7,"name":"action overrides accent","bbox":[798,176,8,126]}
+{"kind":"textbox","id":"sh/kz210vqt","slide":7,"name":"action overrides value","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[824,191,304,58]}
+{"kind":"textbox","id":"sh/50v290re","slide":7,"name":"action overrides label","text":"action overrides","textPreview":"action overrides","textChars":16,"textLines":1,"bbox":[826,254,302,28]}
+{"kind":"shape","id":"sh/ixkjyl8n","slide":7,"name":"Retain panel","bbox":[64,344,535,244]}
+{"kind":"textbox","id":"sh/jytk7q98","slide":7,"name":"Retain heading","text":"RETAIN","textPreview":"RETAIN","textChars":6,"textLines":1,"bbox":[94,370,160,30]}
+{"kind":"textbox","id":"sh/03i1oba9","slide":7,"name":"Retain title","text":"Stable pure-PPO model","textPreview":"Stable pure-PPO model","textChars":21,"textLines":1,"bbox":[94,413,420,45]}
+{"kind":"textbox","id":"sh/l4rixwru","slide":7,"name":"Retain body","text":"It already provides collision-free direct navigation and is the final promoted checkpoint.","textPreview":"It already provides collision-free direct navigation and is the final promoted checkpoint.","textChars":90,"textLines":1,"bbox":[94,474,420,77]}
+{"kind":"shape","id":"sh/hozq58fm","slide":7,"name":"Next panel","bbox":[625,344,519,244]}
+{"kind":"textbox","id":"sh/gnq9c3y1","slide":7,"name":"Next heading","text":"NEXT","textPreview":"NEXT","textChars":4,"textLines":1,"bbox":[655,370,160,30]}
+{"kind":"textbox","id":"sh/fmh83yxg","slide":7,"name":"Next title","text":"Improve efficiency, not safety","textPreview":"Improve efficiency, not safety","textChars":30,"textLines":1,"bbox":[655,413,450,45]}
+{"kind":"textbox","id":"sh/ul87atgv","slide":7,"name":"Next body","text":"Recurrent memory · richer observations · hardware-in-the-loop validation","textPreview":"Recurrent memory · richer observations · hardware-in-the-loop validation","textChars":72,"textLines":1,"bbox":[655,478,440,68]}
+{"kind":"textbox","id":"sh/psjq98fi","slide":7,"name":"Closing statement","text":"Pure PPO learned collision-free navigation online—without a scripted policy or safety intervention.","textPreview":"Pure PPO learned collision-free navigation online—without a scripted policy or safety intervention.","textChars":99,"textLines":1,"bbox":[110,620,1060,42]}
+{"kind":"textbox","id":"sh/orq9g3yx","slide":7,"name":"Footer label","text":"Robot Navigation · Pure PPO","textPreview":"Robot Navigation · Pure PPO","textChars":27,"textLines":1,"bbox":[64,683,500,18]}
+{"kind":"textbox","id":"sh/3qh87yxs","slide":7,"name":"Slide number","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1154,680,62,22]}
+{"kind":"notes","id":"nt/jxpo4e","slide":7,"text":"[Sources]\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\policy_evaluation.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\ppo_stress_evaluation.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\results\\ppo_pure_training.json\n- \\\\wsl.localhost\\Ubuntu\\home\\wpy\\documents\\ECECambridgeProject\\Robot_Navigation_Project_Report.docx\n[/Sources]"}
